@@ -1,0 +1,3 @@
+/home/gonapuccin/ZEUS/build/CMakeFiles/main.dir
+/home/gonapuccin/ZEUS/build/CMakeFiles/edit_cache.dir
+/home/gonapuccin/ZEUS/build/CMakeFiles/rebuild_cache.dir
